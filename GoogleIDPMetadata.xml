@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" entityID="https://accounts.google.com/o/saml2?idpid=C03qoc7dc" validUntil="2029-09-11T11:36:53.000Z">
+  <md:IDPSSODescriptor WantAuthnRequestsSigned="false" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>MIIDdjCCAl6gAwIBAgIGAZHmBZ5/MA0GCSqGSIb3DQEBCwUAMHwxFDASBgNVBAoTC0dvb2dsZSBJ
+bmMuMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MQ8wDQYDVQQDEwZHb29nbGUxGTAXBgNVBAsTEEdv
+b2dsZSBXb3Jrc3BhY2UxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMB4XDTI0MDkx
+MjExMzY1M1oXDTI5MDkxMTExMzY1M1owfDEUMBIGA1UEChMLR29vZ2xlIEluYy4xFjAUBgNVBAcT
+DU1vdW50YWluIFZpZXcxDzANBgNVBAMTBkdvb2dsZTEZMBcGA1UECxMQR29vZ2xlIFdvcmtzcGFj
+ZTELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWEwggEiMA0GCSqGSIb3DQEBAQUAA4IB
+DwAwggEKAoIBAQDN2yY1wgkUFZDGZhyQLbGR2kmyQVfo9fAsIrknAZuNr63zwY9wV2zMM6KF/AaM
+/NINrN7FnD9t9F1Rqv9xM6GN9iyRo+ezOJ7qHzcsGJ/UTm0q0yBzX/WZMOg72grI95IoGKGbVqFk
+nDIgP115Zb/Ku/qHuu1062KH8a/Jsu7ehMUmg5i3tfpiQo3gksxnRp37wcnpnQP5d0SD6DVbD5Ci
+bsHuClxyapw/d9JPFt+NY9RnRn9l749skWTp5eaiWdIyIqal70IyxUAA2VKj/NxTnVEHqPTPpQC6
+0ix26EW5FHbJq6qMtxeJMFEhdTF/07O8ACOAztjw8Yw54CqZHQNjAgMBAAEwDQYJKoZIhvcNAQEL
+BQADggEBAMvSbGU0br7PLmtGoo4c4P6ax9Ypt3aGe2sxIYkrlg4kxf5KVrSwtJuORqd2wb6EPqWZ
+Dpv4nc+rjiJNwXb6wF/OvGqKwyNF3JS1vdViG6+PWprGX4Hqk0Ib8Qxxw5V5+VunBOHa4UdkFiXO
+KoIFrGFJKeozYdMtcIQjAgqENF82MTlGFk9C5MyY9YqYr0Rrlkyngk4hvJbXu7PT7wM+aPfbT/0+
+hSnIkLI/HrhQL3xtnKJ5mNN8TP3woK7STW9wi0PVN7YivImx/uvklJRjiY8YsC436lS4pm0zeFAj
+U980MGLthGk2s7DNZbYOSkfKh83nVsve8nykxGI0Le+rBDw=</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</md:NameIDFormat>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://accounts.google.com/o/saml2/idp?idpid=C03qoc7dc"/>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://accounts.google.com/o/saml2/idp?idpid=C03qoc7dc"/>
+  </md:IDPSSODescriptor>
+</md:EntityDescriptor>
